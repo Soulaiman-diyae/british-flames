@@ -392,7 +392,12 @@
     "Complexe Kawasim, Tanger": "Complexe Kawasim, Tangier",
     "Desserte Qur Golf": "Desserte Qur Golf",
     "Commandes et livraison à domicile": "Orders and home delivery",
-    "Commander sur WhatsApp": "Order on WhatsApp"
+    "Commander sur WhatsApp": "Order on WhatsApp",
+
+    /* ----- Signature ----- */
+    "Vous voulez un site comme celui-ci ? Touchez un nom pour nous écrire.": "Want a site like this? Tap a name to message us.",
+    "Écrire à Diyae (WhatsApp)": "Message Diyae (WhatsApp)",
+    "Écrire à Soulaiman (WhatsApp)": "Message Soulaiman (WhatsApp)"
   };
 
   const ES = {
@@ -773,7 +778,12 @@
     "Complexe Kawasim, Tanger": "Complexe Kawasim, Tánger",
     "Desserte Qur Golf": "Desserte Qur Golf",
     "Commandes et livraison à domicile": "Pedidos y entrega a domicilio",
-    "Commander sur WhatsApp": "Pedir por WhatsApp"
+    "Commander sur WhatsApp": "Pedir por WhatsApp",
+
+    /* ----- Signature ----- */
+    "Vous voulez un site comme celui-ci ? Touchez un nom pour nous écrire.": "¿Quieres una web como esta? Toca un nombre para escribirnos.",
+    "Écrire à Diyae (WhatsApp)": "Escribir a Diyae (WhatsApp)",
+    "Écrire à Soulaiman (WhatsApp)": "Escribir a Soulaiman (WhatsApp)"
   };
 
   const DICTS = { en: EN, es: ES };
