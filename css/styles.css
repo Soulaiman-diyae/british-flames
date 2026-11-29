@@ -1139,7 +1139,8 @@ a, button, summary { touch-action: manipulation; }
 /* La même que sur le site Aurea Premium Cars : « Made with passion by Diyae & Soulaiman ».
    Chaque nom ouvre le WhatsApp de la personne. Un reflet passe sur les noms et un petit badge
    WhatsApp pulse à côté de chacun, pour montrer qu'on peut les toucher.
-   Bande sombre sous le pied de page orange, pour garder l'or lisible. */
+   Couleurs du feu : la ligne est en ambre, les noms passent du jaune au rouge comme une flamme,
+   et le reflet clair les traverse toujours. Bande sombre sous le pied de page orange pour la lisibilité. */
 @font-face { font-family: "Daniel Davis"; src: url("../assets/fonts/daniel-davis.otf?v=2") format("opentype"); font-display: swap; }
 .sig-band { background: var(--bg); color: var(--cream); }
 .sig {
@@ -1147,25 +1148,25 @@ a, button, summary { touch-action: manipulation; }
   padding-top: var(--s-400);
   padding-bottom: calc(var(--s-400) + 56px + env(safe-area-inset-bottom));
 }
-.sig-line { font-family: "Daniel Davis", "Brush Script MT", "Segoe Script", cursive; font-size: 34px; line-height: 1.5; color: #CCA158; letter-spacing: 0; white-space: nowrap; }
+.sig-line { font-family: "Daniel Davis", "Brush Script MT", "Segoe Script", cursive; font-size: 34px; line-height: 1.5; color: var(--amber); letter-spacing: 0; white-space: nowrap; }
 .sig-name {
   position: relative; display: inline-flex; align-items: center; gap: 6px; padding: 0 2px; text-decoration: none;
-  background: linear-gradient(100deg, #CCA158 0 38%, #fff3cf 50%, #CCA158 62% 100%); background-size: 260% 100%; background-position: 100% 0;
+  background: linear-gradient(100deg, var(--yellow) 0, var(--orange) 22%, var(--red-hot) 38%, #FFF4D6 50%, var(--red-hot) 62%, var(--orange) 78%, var(--yellow) 100%); background-size: 260% 100%; background-position: 100% 0;
   -webkit-background-clip: text; background-clip: text; color: transparent;
   animation: sigShine 5s ease-in-out infinite; transition: transform 250ms var(--ease);
 }
 .sig-line .sig-name:last-child { animation-delay: .5s; }
 @keyframes sigShine { 0%, 60% { background-position: 100% 0; } 100% { background-position: 0 0; } }
-.sig-name::after { content: ""; position: absolute; left: 2px; right: 26px; bottom: 6px; height: 1px; background: #CCA158; opacity: .45; transform-origin: left; transition: transform 300ms var(--ease), opacity 300ms; }
+.sig-name::after { content: ""; position: absolute; left: 2px; right: 26px; bottom: 6px; height: 1px; background: var(--orange); opacity: .45; transform-origin: left; transition: transform 300ms var(--ease), opacity 300ms; }
 .sig-name:hover, .sig-name:focus-visible { transform: translateY(-2px); }
 .sig-name:hover::after, .sig-name:focus-visible::after { opacity: 1; }
-.sig-name:focus-visible { outline-color: #CCA158; }
-.sig-badge { position: relative; display: inline-grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: #CCA158; color: #0a0a0a; font-size: 12px; font-family: system-ui, sans-serif; line-height: 1; vertical-align: middle; }
+.sig-name:focus-visible { outline-color: var(--amber); }
+.sig-badge { position: relative; display: inline-grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: var(--red); color: var(--yellow); font-size: 12px; font-family: system-ui, sans-serif; line-height: 1; vertical-align: middle; }
 .sig-badge .icon { width: 12px; height: 12px; vertical-align: 0; }
-.sig-badge::before { content: ""; position: absolute; inset: 0; border-radius: 50%; box-shadow: 0 0 0 0 rgba(204, 161, 88, .55); animation: sigPulse 2.4s ease-out infinite; }
+.sig-badge::before { content: ""; position: absolute; inset: 0; border-radius: 50%; box-shadow: 0 0 0 0 rgba(255, 107, 10, .6); animation: sigPulse 2.4s ease-out infinite; }
 .sig-name:last-child .sig-badge::before { animation-delay: 1.2s; }
-@keyframes sigPulse { 0% { box-shadow: 0 0 0 0 rgba(204, 161, 88, .55); } 70%, 100% { box-shadow: 0 0 0 9px rgba(204, 161, 88, 0); } }
-.sig-name:hover .sig-badge { background: #fff3cf; }
+@keyframes sigPulse { 0% { box-shadow: 0 0 0 0 rgba(255, 107, 10, .6); } 70%, 100% { box-shadow: 0 0 0 9px rgba(255, 107, 10, 0); } }
+.sig-name:hover .sig-badge { background: var(--orange); color: #fff; }
 .sig-hint { font: 500 12px/1.4 var(--font-body); color: var(--muted); letter-spacing: .02em; }
 @media (max-width: 720px) {
   .sig-line { font-size: 30px; white-space: normal; line-height: 1.35; }
