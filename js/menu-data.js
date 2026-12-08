@@ -69,12 +69,11 @@ window.BF_MENU = [
     id: "burgers", label: "Burgers", title: "Burgers & smash burgers", ratio: "1 / 1",
     note: "Menu : frites et boisson pour 15 DH de plus",
     items: [
-      { n: "British Big Tasty", img: "big-tasty", p: 49, best: 1, d: "Bœuf frais 150 g, fromage, salade, tomate, oignon et sauce Big Tasty" },
       { n: "Burger classique", img: "g-classic-burger", p: 29 },
       { n: "Cheeseburger", img: "g-cheeseburger", p: 35 },
       { n: "Smash Burger", img: "g-smash-burger", p: 39 },
       { n: "Double Smash Burger", img: "g-double-smash-burger", p: 55 },
-      { n: "British Flames Signature Burger", img: "g-british-flames-signature-burger", p: 59 },
+      { n: "British Flames Signature Burger", img: "g-british-flames-signature-burger", p: 59, best: 1 },
       { n: "Double cheeseburger", img: "double-cheeseburger" },
       { n: "Triple burger", img: "triple-burger" },
       { n: "Burger poulet grillé", img: "burger-poulet-grille" },
