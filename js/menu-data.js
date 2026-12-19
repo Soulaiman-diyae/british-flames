@@ -296,7 +296,6 @@ window.BF_MENU = [
       { n: "Sidi Ali", img: "g-sidi-ali-25-33-cl", p: 5, d: "25 cl ou 33 cl" },
       { n: "Oulmès", img: "g-oulmes-25-cl", p: 8, d: "25 cl" },
       { n: "Lipton Ice Tea", img: "g-lipton-ice-tea-50-cl", p: 15, d: "50 cl" },
-      { n: "Jus frais", img: "jus-frais", p: 18, d: "Selon saison. Orange, citron, carotte, pomme ou mixte" },
       { n: "Rubicon", img: "boissons-fraiches", p: 20 },
       { n: "Red Bull", img: "g-red-bull-25-cl", p: [["25 cl", 25], ["33 cl", 30]] }
     ]
