@@ -124,7 +124,7 @@
     "Téléphone et WhatsApp": "Phone and WhatsApp",
     "À compléter : numéro pour commander": "To be added: number for orders",
     "Horaires": "Opening hours",
-    "12h – minuit": "Noon – midnight",
+    "12pm – 12am": "12pm – 12am",
     "Tous les jours, 7 jours sur 7": "Every day, 7 days a week",
     "Plan du quartier autour de British Flames, Tanger": "Map of the area around British Flames, Tangier",
     "British Flames se trouve sur la Desserte Qur Golf, entre la Pharmacie Al Madina et le rond-point El Moujahidine, au sud du Royal Golf de Tanger.":
@@ -510,7 +510,7 @@
     "Téléphone et WhatsApp": "Teléfono y WhatsApp",
     "À compléter : numéro pour commander": "Por completar: número para pedidos",
     "Horaires": "Horario",
-    "12h – minuit": "12:00 – medianoche",
+    "12pm – 12am": "12pm – 12am",
     "Tous les jours, 7 jours sur 7": "Todos los días, de lunes a domingo",
     "Plan du quartier autour de British Flames, Tanger": "Plano del barrio alrededor de British Flames, Tánger",
     "British Flames se trouve sur la Desserte Qur Golf, entre la Pharmacie Al Madina et le rond-point El Moujahidine, au sud du Royal Golf de Tanger.":
