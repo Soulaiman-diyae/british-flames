@@ -229,6 +229,18 @@ window.BF_MENU = [
     ]
   },
   {
+    id: "salad-boxes", label: "Salad Boxes", title: "Salad Boxes", ratio: "1 / 1",
+    items: [
+      { n: "Garden Mix", img: "salad-box-garden-mix", p: 22, d: "Laitue, concombre, tomates cerises, maïs et carottes" },
+      { n: "Egg & Potato", img: "salad-box-egg-potato", p: 25, d: "Œuf, pommes de terre, carottes, olives vertes et laitue" },
+      { n: "Tuna Rice", img: "salad-box-tuna-rice", p: 32, d: "Thon, riz, maïs, concombre et tomates cerises" },
+      { n: "Avocado Egg", img: "salad-box-avocado-egg", p: 35, d: "Avocat, œuf, olives vertes, concombre, tomates cerises et laitue" },
+      { n: "Grilled Chicken", img: "salad-box-grilled-chicken", p: 39, d: "Poulet grillé, riz, carottes, maïs et laitue" },
+      { n: "Spicy Chicken", img: "salad-box-spicy-chicken", p: 42, d: "Poulet épicé, avocat, piments jalapeños, maïs, tomates et laitue" },
+      { n: "Prawn Deluxe", img: "salad-box-prawn-deluxe", p: 49, d: "Crevettes, avocat, riz, pâtes, betterave et carottes" }
+    ]
+  },
+  {
     id: "frites-snacks", label: "Frites & snacks", title: "Frites & snacks", ratio: "1 / 1",
     items: [
       { n: "Frites classiques", img: "g-frites-classiques-150-g", p: 10, d: "150 g" },
